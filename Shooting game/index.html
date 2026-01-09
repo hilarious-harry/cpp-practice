@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dot Clicker Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="input-container">
+        <label for="username">Enter your name: </label>
+        <input type="text" id="username">
+    </div>
+    <div class="game-container">
+        <div id="dot"></div>
+    </div>
+    <div class="score-container">
+        Score: <span id="score">0</span>
+    </div>
+    <div class="timer-container">
+        Time Left: <span id="timer">30</span> seconds
+    </div>
+    <div id="end-game-message" class="end-game-message"></div>
+    <button id="start-button">Start Game</button>
+    <button id="next-player-button" style="display: none;">Next Player</button>
+    <button id="show-results-button" style="display: none;">Show Results</button>
+    <button id="restart-button" style="display: none;">Restart</button>
+    <script src="script.js"></script>
+</body>
+</html>
